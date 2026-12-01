@@ -238,6 +238,7 @@ Consistently improve my **Data Structures & Algorithms** skills and prepare for 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Suraj-737/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0633-sum-of-square-numbers](https://github.com/Suraj-737/LeetCode/tree/master/0633-sum-of-square-numbers) |
 | [0836-rectangle-overlap](https://github.com/Suraj-737/LeetCode/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/Suraj-737/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Suraj-737/LeetCode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Suraj-737/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Suraj-737/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -309,6 +310,7 @@ Consistently improve my **Data Structures & Algorithms** skills and prepare for 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Suraj-737/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Suraj-737/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0633-sum-of-square-numbers](https://github.com/Suraj-737/LeetCode/tree/master/0633-sum-of-square-numbers) |
+| [1201-ugly-number-iii](https://github.com/Suraj-737/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Suraj-737/LeetCode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Suraj-737/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Suraj-737/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -476,6 +478,7 @@ Consistently improve my **Data Structures & Algorithms** skills and prepare for 
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Suraj-737/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Suraj-737/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
@@ -518,5 +521,22 @@ Consistently improve my **Data Structures & Algorithms** skills and prepare for 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Suraj-737/LeetCode/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Suraj-737/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Suraj-737/LeetCode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Suraj-737/LeetCode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Suraj-737/LeetCode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Suraj-737/LeetCode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
